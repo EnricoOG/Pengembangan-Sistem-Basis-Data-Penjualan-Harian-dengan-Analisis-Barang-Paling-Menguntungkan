@@ -1,0 +1,3 @@
+interface Aksi {
+    void simpan();
+}
